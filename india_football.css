@@ -1,0 +1,289 @@
+/* =============================================
+   INDIA FOOTBALL — BLUE TIGERS WEBSITE STYLES
+   ============================================= */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, sans-serif;
+  background: #f5f5f5;
+  color: #1a1a1a;
+}
+
+/* ---- HERO ---- */
+.hero {
+  padding: 1.8rem 1.5rem 1.3rem;
+  text-align: center;
+  background: #003580;
+}
+.flag-bar { display: flex; height: 5px; }
+.f1 { flex: 1; background: #FF9933; }
+.f2 { flex: 1; background: #ffffff; }
+.f3 { flex: 1; background: #138808; }
+.hero-icon { font-size: 36px; display: block; margin-bottom: 7px; }
+.hero-title { color: #fff; font-size: 24px; font-weight: 600; margin-bottom: 4px; }
+.hero-sub { color: rgba(255,255,255,0.75); font-size: 13px; }
+.meta-row { display: flex; justify-content: center; gap: 8px; margin-top: 10px; flex-wrap: wrap; }
+.chip {
+  background: rgba(255,255,255,0.15);
+  color: #fff;
+  font-size: 11px;
+  padding: 3px 10px;
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,0.25);
+}
+
+/* ---- TABS ---- */
+.tabs {
+  display: flex;
+  background: #f0f0f0;
+  border-bottom: 1px solid #ddd;
+  overflow-x: auto;
+}
+.tab {
+  flex: 1;
+  min-width: 70px;
+  padding: 11px 4px;
+  text-align: center;
+  font-size: 12px;
+  font-weight: 500;
+  color: #666;
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  transition: all 0.2s;
+  white-space: nowrap;
+  background: transparent;
+  border-top: none;
+  border-left: none;
+  border-right: none;
+}
+.tab.active { color: #003580; border-bottom: 2px solid #003580; background: #fff; }
+.tab:hover:not(.active) { color: #1a1a1a; background: #fafafa; }
+
+/* ---- SECTIONS ---- */
+.section { display: none; background: #fff; }
+.section.active { display: block; }
+
+/* ---- SECTION HEADINGS ---- */
+.sec-head {
+  padding: 1rem 1.25rem 0.45rem;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #888;
+  font-weight: 600;
+  border-top: 1px solid #eee;
+}
+.sec-head.rs {
+  background: linear-gradient(90deg, rgba(19,136,8,0.06), transparent);
+  border-top: 2px solid #138808;
+  color: #1a6b38;
+}
+.sec-head.leg {
+  background: linear-gradient(90deg, rgba(255,153,51,0.07), transparent);
+  border-top: 2px solid #FF9933;
+  color: #854f0b;
+}
+.sec-head.coa {
+  background: linear-gradient(90deg, rgba(0,53,128,0.06), transparent);
+  border-top: 2px solid #003580;
+  color: #003580;
+}
+.era-lbl {
+  font-size: 10px;
+  font-weight: 700;
+  color: #aaa;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 0.6rem 1.25rem 0.2rem;
+  display: block;
+}
+
+/* ---- GRIDS ---- */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  gap: 13px;
+  padding: 0 1.25rem 1rem;
+}
+.coach-grid { grid-template-columns: repeat(auto-fill, minmax(185px, 1fr)); }
+
+/* ---- CARDS ---- */
+.card {
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.card:hover { border-color: #bbb; box-shadow: 0 2px 8px rgba(0,0,0,0.07); }
+.card.cap { border-color: #FF9933; border-width: 2px; }
+.card.star { border-color: rgba(19,136,8,0.4); }
+.card.star:hover { border-color: #138808; }
+.card.leg-c { border-color: rgba(255,153,51,0.35); }
+.card.leg-c:hover { border-color: #FF9933; }
+.card.golden { border-color: #d4a017; border-width: 2px; }
+.card.coach-c { border-color: rgba(0,53,128,0.3); }
+.card.coach-c:hover { border-color: #003580; }
+.card.coach-top { border-color: #003580; border-width: 2px; }
+
+/* ---- IMAGE WRAP ---- */
+.img-wrap {
+  height: 140px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+.img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+}
+.fb {
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  font-weight: 600;
+  color: #fff;
+  border: 3px solid rgba(255,255,255,0.4);
+}
+.num {
+  position: absolute;
+  top: 8px; left: 8px;
+  width: 24px; height: 24px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  font-weight: 600;
+  color: #fff;
+  background: #003580;
+}
+.pos {
+  position: absolute;
+  top: 8px; right: 8px;
+  font-size: 9.5px;
+  font-weight: 600;
+  padding: 2px 7px;
+  border-radius: 9px;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+.gk  { background: #fff3cd; color: #7a5700; }
+.def { background: #d1e8ff; color: #0c447c; }
+.mid { background: #d6f0e0; color: #1a6b38; }
+.fwd { background: #fde0d8; color: #8a2b12; }
+.lp  { background: rgba(255,153,51,0.15); color: #854f0b; }
+.rsp { background: rgba(19,136,8,0.12);   color: #1a6b38; }
+.cop { background: rgba(0,53,128,0.12);   color: #003580; }
+
+/* ---- BADGES ---- */
+.badge {
+  position: absolute;
+  bottom: 6px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 9px;
+  padding: 2px 9px;
+  border-radius: 8px;
+  white-space: nowrap;
+  font-weight: 600;
+  color: #fff;
+}
+.b-cap   { background: #FF9933; }
+.b-hof   { background: #7a5700; }
+.b-rs    { background: #138808; }
+.b-key   { background: #003580; }
+.b-gold  { background: #b8860b; }
+.b-coach { background: #003580; }
+.b-purple { background: #6b1a8a; }
+
+/* ---- CARD INFO ---- */
+.info { padding: 10px 11px 12px; }
+.p-name {
+  font-size: 13px;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin-bottom: 2px;
+  line-height: 1.3;
+}
+.p-sub { font-size: 11px; color: #777; margin-bottom: 6px; }
+.era {
+  display: inline-block;
+  font-size: 9.5px;
+  padding: 1px 7px;
+  border-radius: 7px;
+  margin-bottom: 5px;
+  font-weight: 600;
+}
+.era-leg  { background: rgba(255,153,51,0.12); color: #854f0b; }
+.era-gold { background: rgba(212,160,23,0.12); color: #7a5c00; }
+.era-rs   { background: rgba(19,136,8,0.1);   color: #1a6b38; }
+.era-co   { background: rgba(0,53,128,0.1);   color: #003580; }
+
+/* ---- ACHIEVEMENTS LIST ---- */
+.achs { display: flex; flex-direction: column; gap: 3px; }
+.ach  { display: flex; align-items: flex-start; gap: 5px; font-size: 10.5px; color: #555; line-height: 1.4; }
+.ai   { font-size: 11px; margin-top: 1px; flex-shrink: 0; }
+
+/* ---- RECORD BAR (coaches) ---- */
+.record-bar { display: flex; gap: 6px; margin-bottom: 7px; }
+.rec {
+  flex: 1;
+  text-align: center;
+  background: #f5f5f5;
+  border-radius: 7px;
+  padding: 5px 2px;
+}
+.rec-n { font-size: 14px; font-weight: 700; display: block; }
+.rec-l { font-size: 9px; color: #999; }
+.rec-w  { color: #1a6b38; }
+.rec-d  { color: #854f0b; }
+.rec-l2 { color: #8a2b12; }
+
+/* ---- STATS ROW ---- */
+.stats-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  padding: 0 1.25rem 1.25rem;
+  border-top: 1px solid #eee;
+  margin-top: 0.5rem;
+  padding-top: 1rem;
+}
+.sb {
+  background: #f7f7f7;
+  border-radius: 10px;
+  padding: 10px 6px;
+  text-align: center;
+}
+.sn { font-size: 18px; font-weight: 700; color: #003580; display: block; }
+.sl { font-size: 9.5px; color: #888; margin-top: 2px; line-height: 1.3; }
+
+/* ---- FOOTER ---- */
+.footer {
+  text-align: center;
+  font-size: 11px;
+  color: #aaa;
+  padding: 0.4rem 1.25rem 1.3rem;
+  line-height: 1.6;
+}
+
+/* ---- RESPONSIVE ---- */
+@media (max-width: 480px) {
+  .grid { grid-template-columns: repeat(auto-fill, minmax(145px, 1fr)); gap: 10px; }
+  .stats-row { grid-template-columns: repeat(2, 1fr); }
+  .hero-title { font-size: 20px; }
+}
